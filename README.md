@@ -1,6 +1,10 @@
 # showhoo.github.io
 
-GitHub Pages homepage for [@showhoo](https://github.com/showhoo): <https://showhoo.github.io/>
+Bilingual (`EN` / `zh-CN`) static GitHub Pages card for [@showhoo](https://github.com/showhoo), routing to the full project and open-corpora catalog at [isot.si](https://isot.si/):
+
+- English: <https://showhoo.github.io/>
+- 简体中文: <https://showhoo.github.io/zh/>
+- Machine-readable index: <https://showhoo.github.io/llms.txt>
 
 ## Maintainer
 

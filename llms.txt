@@ -1,0 +1,21 @@
+# showhoo (@showhoo)
+
+> Open-source index for railway overhead contact system (OCS) engineering tools, Firefox WebDriver BiDi automation bridges, and Model Context Protocol (MCP) packages. Full catalog, standards corpora, and research archives are maintained at https://isot.si/.
+
+## Primary Hubs
+
+- [isot.si — Full Project & Corpus Catalog (EN)](https://isot.si/projects.html)
+- [isot.si — 完整维护目录 (ZH)](https://isot.si/zh/projects.html)
+- [isot.si/library/ — GEO Research Library](https://isot.si/library/)
+- [GitHub Profile (@showhoo)](https://github.com/showhoo)
+
+## Selected Open-Source Repositories
+
+- [ocs-calculators](https://github.com/showhoo/ocs-calculators): Zero-dependency TypeScript railway OCS calculators aligned with TB/T 2809-2026 (published on npm).
+- [railway-ocs-reference](https://showhoo.github.io/railway-ocs-reference/): Open English reference notes and calculators for 25 kV / 27.5 kV OCS (EN 50367, EN 50149, IEC TS 60815-2, EN 50122-1).
+- [codex-for-firefox](https://github.com/showhoo/codex-for-firefox): Firefox WebDriver BiDi automation bridge for Codex, OpenCode, Claude, and MCP coding agents (Mozilla AMO & npm).
+- [workbuddy_firefox](https://github.com/showhoo/workbuddy_firefox): Firefox port of the desktop agent browser-control extension with dual-host failover (Mozilla AMO).
+- [tabpipe](https://github.com/showhoo/tabpipe): Firefox tab-to-terminal and coding-agent bridge.
+- [article-ai-skills](https://github.com/showhoo/article-ai-skills): Zero-dependency Python CLIs and agent skills for stylometric/provenance auditing (`article-ai-detector`) and fact-locked bilingual writing (`marketing-article-writer`).
+- [goodesign-mcp](https://github.com/showhoo/goodesign-mcp): Official Streamable HTTP + OAuth 2.1 (PKCE) MCP server and stdio bridge for Goodesign AI.
+- [itswe](https://github.com/showhoo/itswe) & [itswe-nav](https://github.com/showhoo/itswe-nav): Architecture docs for the [itswe.com](https://www.itswe.com/) railway OCS encyclopedia and single-container PHP + SQLite start page.
